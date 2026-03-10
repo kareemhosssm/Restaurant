@@ -1,0 +1,77 @@
+.navbar {
+    height: 60px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    border-bottom: 2px solid #d4af37;
+    /* الخط الدهبي */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.search input {
+    width: 250px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.search input:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+    outline: none;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.notification {
+    position: relative;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #0b1f33;
+    transition: 0.3s;
+}
+
+.notification:hover {
+    color: #d4af37;
+}
+
+.badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #d4af37;
+    /* دهبي */
+    color: #000;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.user img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid #d4af37;
+}
+
+.user span {
+    font-weight: 500;
+    color: #0b1f33;
+}

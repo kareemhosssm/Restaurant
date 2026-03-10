@@ -1,0 +1,13 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+.container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    min-height: calc(100vh - 120px);
+    
+}
